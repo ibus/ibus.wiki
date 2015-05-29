@@ -1,4 +1,5 @@
 Install IBus on Debian
+
 Phase-Deploy
 
 The default input method for Debian is SCIM. To install iBus, use the following command.
