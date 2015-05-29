@@ -16,7 +16,7 @@ Zhuyin is not included, as without end-key or other state support, it does not w
 | Input<br/>method<br/>name | Chinese Name |variant | Author | License | Copyright page| Patent Status|Free to pack | SCIM |
 | ----------------- | ------------ | ------ | ------ | ------- | ------------- | ------------ | ----------- | ---- |
 |[array](http://www.array.com.tw)|行列|30|廖明德|Free to redistribute|[www.array.com.tw](http://www.array.com.tw/BOX/BOX5.htm)| |Yes|Yes|
-|[boshiamy](http://boshiamy.com/)|嘸蝦米| |劉重次|Propriety|No free redistribution<br />[boshiamy.com](http://boshiamy.com/product_authorize.html)|122588, Expired in 2003-11-11|[Compatible +][+] |No|
+|[boshiamy](http://boshiamy.com/)|嘸蝦米| |劉重次|Propriety|No free redistribution<br />[boshiamy.com](http://boshiamy.com/product_authorize.html)|122588, Expired in 2003-11-11|[Compatible +](#+) |No|
 |cangjie3|倉頡|3|朱邦復|Free to redistribute|Author lifted the restriction of his patent in 1982|027984, Expired in 1989-12-01|Yes|Yes|
 |[cangjie5](http://www.chinesecj.com/forum/)|倉頡|5|朱邦復/倉頡之友馬來西亞|Free to redistribute|Author lifted the restriction of his patent in 1982|027984, Expired in 1989-12-01|Yes|Yes|
 |cantonese|廣東拼音 | | Unknown (Unless its from [www.html.com.hk](http://www.html.com.hk/chispace/canton.asp), which prohibit redistribution) | | | | |Yes|
@@ -30,7 +30,7 @@ Zhuyin is not included, as without end-key or other state support, it does not w
 |[scj6](http://www.scj2000.com/)|快速倉頡|6|麥志洪|GPLv3|[download.scj2000.net](http://download.scj2000.net/src/COPYING)|No|Yes|Yes|
 |stroke5|筆順五碼| |梁敬文 (Kingman Leung)| GPLv3+ | | | Yes |Yes|
 |[wu](http://input.foruto.com/wu/index.html)|上海吳語注音| |[input.foruto.com](http://input.foruto.com/wu/index.html)|GPLv3|[input.foruto.com](http://input.foruto.com/wu/index.html)|No|Yes|Yes|
-|[wubi (Wang)](http://www.wangma.com.cn/)|王碼五筆|86|王永民|Propriety, Shareware | A [list](http://www.wangma.com.cn/Sharing.asp?id=94) of organizations that bought Wangma Wubi's patent, which implies Wangma Wubi cannot be redistributed freely. |CN85100837 (Applicant Date is 1985.04.01, should be expired now) |[Compatible +][+]|No|
+|[wubi (Wang)](http://www.wangma.com.cn/)|王碼五筆|86|王永民|Propriety, Shareware | A [list](http://www.wangma.com.cn/Sharing.asp?id=94) of organizations that bought Wangma Wubi's patent, which implies Wangma Wubi cannot be redistributed freely. |CN85100837 (Applicant Date is 1985.04.01, should be expired now) |[Compatible +](#+)|No|
 |[wubi (Jidian)](http://freeime.xoom.it/)|極點五筆|86|杜志民|Propriety, Free to download| [freeime.xoom.it](http://freeime.xoom.it/)| |Not sure|Yes|
 |[wubi (HaiFeng)](http://sunhaifeng.net/Villa/default.asp)|海峰五筆|86|孫海峰| BSD | | |Yes|No|
 |[xinhua](http://www.fhpi.cn/)|新華| |潘英|Need permission for commercial, otherwise free|[www.fhpi.cn](http://www.fhpi.cn/fiuxkex.htm)|CN1142075|Not in Fedora|Yes|
@@ -39,4 +39,4 @@ Zhuyin is not included, as without end-key or other state support, it does not w
 |[ziranma](http://www.zrm.com.cn/)|自然碼| |周志农|Propriety|Not sure: [this site](http://www.zrm.com.cn/download.htm) provides downloads for upgrade and "free( as in beer)", but does not reveal whether we can redistribute it|CN1204081|Not sure|Yes|
 
 ### Legend ###
-[+]: If it shows Compatible in "Free to pack", that means
+<a name="+"></a>+: If it shows Compatible in "Free to pack", that means
