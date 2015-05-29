@@ -10,15 +10,15 @@ But if it does not "just work" then this page is for you. Following sections lis
 ## 2.1 Does the DE or WM support XDG autostart? ##
 [XDG autostart](http://standards.freedesktop.org/autostart-spec/autostart-spec-latest.html#startup) specifies the how the applications should be started when you start a X session. DE such like GNOME, KDE, LXDE, and XFCE support it. Unfortunately, not all WM support it, if you have one of such WM, you may need to put ibus-daemon in your start up script. 
 
-See [#3._Start_Up_Script Start Up Script](#3._Start_Up_Script Start Up Script) for detail.
+See [Start Up Script](#3._Start_Up_Script) for detail.
 
 ## 2.2 Does your imsettings, im-chooser, im-switch, or other input framework selecting mechanism work? ##
 Some distribution like Fedora an Ubuntu have this mechanism so users can change their input frameworks (such as SCIM, IBus, OXIM) , without logging out.
 If unfortunately, the mechanism does not get along with your DE or WM, then you might need to disable it.
 
-See [#3._Start_Up_Script Start Up Script](#3._Start_Up_Script Start Up Script) for detail.
+See [Start Up Script](#3._Start_Up_Script) for detail.
 
-# 3. Start Up Script#
+# <a name="3._Start_Up_Script"></a>3. Start Up Script#
 *Note:* The following script is designed for Fedora, other system may need to change accordingly.
 
 The following method should work for nearly all DE or WM. However you may need to disable the imsettings and IBus from XDG autostart setting.
