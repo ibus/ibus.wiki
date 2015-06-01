@@ -3,7 +3,7 @@ Welcome to IBus project! It is a next generation input framework.
 
 [![](https://www.openhub.net/images/widget_logos/openhublogo.png "Support ibus by adding it to your stack at Open Hub")](https://www.openhub.net/stack_entries/new?project_id=ibus&ref=sample)
 
-## [Release notes](https://github.com/ibus/ibus/releases)
+## [Download](https://github.com/ibus/ibus/releases)
 Code license: [GNU Lesser GPL](http://www.gnu.org/licenses/lgpl.html)
 
 ## Document
