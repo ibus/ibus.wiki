@@ -16,7 +16,7 @@
   * [ChineseTableLicenseAuditing](ChineseTableLicenseAuditing)
 * [ibus-chewing](ChewingUserGuide)
 * [Develop](Develop)
-  * [Sources](Source)
+  * [Sources](Sources)
   * [DevGuide](DevGuide)
   * [DevDesignForIBusRegistry](DevDesignForIBusRegistry)
   * [DevXML](DevXML)
