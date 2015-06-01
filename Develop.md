@@ -7,3 +7,9 @@ Phase-Implementation
 ```
  $ git clone git://github.com/ibus/ibus-tmpl.git ibus-tmpl
 ```
+
+* [Sources](Source)
+* [DevGuide](DevGuide)
+* [DevDesignForIBusRegistry](DevDesignForIBusRegistry)
+* [DevXML](DevXML)
+* [IBus API references](https://raw.githubusercontent.com/ibus/ibus/master/web/docs/ibus-1.5/index.html)
