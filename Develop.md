@@ -1,0 +1,9 @@
+Guide for engine developer
+
+Phase-Implementation
+
+# How to develop a new engine #
+* download ibus template project, and begin from it.
+```
+ $ git clone git://github.com/ibus/ibus-tmpl.git ibus-tmpl
+```
