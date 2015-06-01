@@ -3,7 +3,7 @@ Source repository page
 Phase-Implementation
 
 # Source repository #
-You can check out the latest unstable source code of IBus using git. Or browse source code via [web interface](http://github.com/ibus/).
+You can check out the latest unstable source code of IBus using git. Or browse source code via [web interface](https://github.com/ibus/ibus/releases).
 
 ## IBus Core ##
 ```
