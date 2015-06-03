@@ -15,7 +15,7 @@ You can check out the latest unstable source code of IBus using git. Or browse s
  $ git clone git://github.com/ibus/ibus-qt.git ibus-qt
 ```
 
-## Chinese !PinYin engine ##
+## Chinese PinYin engine ##
 ```
  $ git clone git://github.com/ibus/ibus-pinyin.git ibus-pinyin
 ```
