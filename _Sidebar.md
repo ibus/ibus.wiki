@@ -1,5 +1,7 @@
 * [Back to the top](Home)
 * [ReadMe](ReadMe)
+* [Downloads](Downloads)
+* [Bug report](BugReport)
 * [Install](Install)
   * [CentOS](CentOS)
   * [Gentoo](Gentoo)
