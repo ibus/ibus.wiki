@@ -12,7 +12,6 @@
   * [FAQ中文版](FAQCN)
 * [ibus-pinyin](PinYinUserGuideCN)
 * [ibus-table](TableReadme)
-  * [IBusTableDevGuide](IBusTableDevGuide)
   * [LaTeX](LaTeX)
   * [HowToCreateATableForIBusTable](HowToCreateATableForIBusTable)
   * [ChineseTableLicenseAuditing](ChineseTableLicenseAuditing)
