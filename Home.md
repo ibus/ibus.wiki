@@ -35,10 +35,10 @@ Welcome to IBus project! It is a next generation input framework.
 We have an #ibus channel on irc.freenode.org for developers.
 
 ## Screen shots
-![](https://raw.githubusercontent.com/ibus/ibus-homepage/master/images/1.jpg)
+![](https://raw.githubusercontent.com/ibus/ibus-homepage/master/images/1.png)
 
-![](https://raw.githubusercontent.com/ibus/ibus-homepage/master/images/2.jpg)
-![](https://raw.githubusercontent.com/ibus/ibus-homepage/master/images/3.jpg)
+![](https://raw.githubusercontent.com/ibus/ibus-homepage/master/images/2.png)
+![](https://raw.githubusercontent.com/ibus/ibus-homepage/master/images/3.png)
 
 ## Links
 ### External links
