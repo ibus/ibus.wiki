@@ -12,4 +12,4 @@ Phase-Implementation
 * [DevGuide](DevGuide)
 * [DevDesignForIBusRegistry](DevDesignForIBusRegistry)
 * [DevXML](DevXML)
-* [IBus API references](https://github.com/ibus/ibus-homepage/blob/master/docs/ibus-1.5/index.html)
+* [IBus API references](https://raw.githubusercontent.com/ibus/ibus-homepage/master/docs/ibus-1.5/index.html)
