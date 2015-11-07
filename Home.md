@@ -27,7 +27,7 @@ Welcome to IBus project! It is a next generation input framework.
 * [M17N project home](http://www.m17n.org/)
 * [SKK input method](http://github.com/ueno/ibus-skk)
 * [Anthy project](http://anthy.sourceforge.jp/)
-* [Hangul project](http://code.google.com/p/libhangul/)
+* [Hangul project](https://github.com/choehwanjin/libhangul)
 * [opencc](http://code.google.com/p/opencc/)
 * [ibus-libpinyin](https://github.com/libpinyin)
 
