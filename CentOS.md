@@ -12,7 +12,7 @@ yum install im-chooser
 ### 2. Enable input method feature ###
 In GNOME dekstop, System => Preferences => Input Method
 
-Alternatively, run the following command as non-root user in terminal:
+Alternatively, run the following command as non-root(root should right) user in terminal:
 ```
 im-chooser
 ```
