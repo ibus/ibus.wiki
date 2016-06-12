@@ -32,5 +32,5 @@ Use `-o` option of `ibus-table-create` to build database without creating index;
 use `-i` option of `ibus-table-create` to create index without building database.
 
 # For packagers #
-Install the database file which is built by `ibus-table-create` `-o`,
-and create index with `ibus-table-create` `-i` in your post-install script script.
+Install the database file which is built by `ibus-table-create -o`,
+and create index with `ibus-table-create -i` in your post-install script script.
