@@ -61,6 +61,7 @@ We have an #ibus channel on irc.freenode.org for developers.
 * [pyzy](https://code.google.com/p/pyzy/)
 * [ibus-pinyin](http://github.com/phuang/ibus-pinyin/tree/master)
 * [ibus-libpinyin](https://github.com/libpinyin)
+* [ibus-typing-booster](https://mike-fabian.github.io/ibus-typing-booster/)
 
 ### Groups
 * [Users' group](http://groups.google.com/group/ibus-user)
