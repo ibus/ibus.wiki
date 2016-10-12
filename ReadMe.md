@@ -59,8 +59,12 @@ IBus means Intelligent Input Bus. It is an open source input framework for Linux
   * ibus-table-wubi-git http://aur.archlinux.org/packages.php?ID=22122
   * ibus-extra-phrases-git http://aur.archlinux.org/packages.php?ID=22121
 
-## OpenSUSE ##
-* Please visit http://download.opensuse.org/repositories/home:/swyear
+## openSUSE 13.1 or later ##
+ 
+```
+ $sudo zypper in ibus-libpinyin ibus-gtk3 ibus-gtk ibus-qt
+```
+ for GNOME, Settings -> Region& Language -> Input Sources -> click "+" -> select Chinese ->Intelligent Pinyin
 
 ## Build & Install From Git repository ##
 Please read [install guide](Install) for users or [developer guide](DevGuide) for developers
