@@ -22,3 +22,4 @@
   * [DevDesignForIBusRegistry](DevDesignForIBusRegistry)
   * [DevXML](DevXML)
   * [IBus API references](http://ibus.github.io/docs/ibus-1.5/index.html)
+* [Plans](Plans)
