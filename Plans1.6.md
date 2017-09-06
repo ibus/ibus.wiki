@@ -1,4 +1,5 @@
-* Delete ui/gtk3/switcher.vala:m_popup_delay_time since now switcher does not take the initial mouse pointer
+These features do not have the compatibility against the current IBus
+
 * Delete deprecated DBus methods
 * Delete deprecated IBus, GTK, GLib APIs
 * [Delete InputContext.SetEngine](https://github.com/flatpak/flatpak/issues/675#issuecomment-292127827) 
