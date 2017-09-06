@@ -1,3 +1,4 @@
+* XIGrabKeycode on Plasma
 * If type quickly, switcher should not take the focus
 * `ibus emoji` command get GdkEvent so that the second launch is not hidden
 * State in PropertyPanel in either GTK and Plasma
