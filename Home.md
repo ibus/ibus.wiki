@@ -21,7 +21,7 @@ Welcome to IBus project! It is a next generation input framework.
 * [Sogou Pinyin Cloud Client](http://code.google.com/p/ibus-cloud-pinyin/)
 * [Unikey engine](http://code.google.com/p/ibus-unikey/)
 * [Fitx engine](http://code.google.com/p/fitx/)
-* [Mozc engine for Japanese](http://code.google.com/p/mozc/)
+* [Mozc engine for Japanese](https://github.com/google/mozc)
 * [Input pad](https://github.com/fujiwarat/input-pad/wiki)
 * [Chewing project home](http://chewing.csie.net/)
 * [M17N project home](http://www.m17n.org/)
