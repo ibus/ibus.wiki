@@ -47,7 +47,7 @@ We have an #ibus channel on irc.freenode.org for developers.
 * [ibus-anthy](http://github.com/fujiwarat/ibus-anthy)
 * [ibus-chewing](http://github.com/definite/ibus-chewing)
 * [ibus-hangul](http://github.com/choehwanjin/ibus-hangul)
-* [mozc](http://code.google.com/p/mozc/)
+* [mozc](https://github.com/google/mozc)
 * [ibus-sunpinyin](http://code.google.com/p/sunpinyin/)
 * [opencc](http://code.google.com/p/opencc/)
 * [ibus-table](https://github.com/kaio/ibus-table/)
