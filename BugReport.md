@@ -19,3 +19,4 @@ The old issues in [https://code.google.com/p/ibus/issues/list](https://code.goog
 * [ibus-tmpl](https://github.com/ibus/ibus/issues)
 * [ibus-libpinyin](https://github.com/libpinyin/ibus-libpinyin/issues)
 * [ibus-kkc](https://github.com/ueno/ibus-kkc/issues)
+* [ibus-typing-booster](https://github.com/mike-fabian/ibus-typing-booster/issues)
