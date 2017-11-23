@@ -7,9 +7,18 @@ GTK
 * GtkAlignment in 3.14 for ibus-setup
 * gtk_widget_set_margin_[left|right] in 3.14 for ibus-setup and ibus-ui-gtk3
 * gtk_misc_set_padding in 3.14 for ibus-ui-gtk3
+* gtk_screen_* in 3.22 for ibus-ui-gtk3
+* gdk_display_list_devices in 3.0 for ibus-ui-gtk3
+* gtk_menu_popup in 3.22 for ibus-ui-gtk3
 
 dconf
 * DconfClient.changed signal in 0.13.4 for ibus-dconf
+
+vala
+* pointer format of Gdk.Event in 0.24 for ibus-ui-gtk3
+* name space of Gdk.x11_* in 0.24 for ibus-ui-gtk3
+* name space of Gdk.X11Display in 0.24 for ibus-ui-gtk3
+* <strike>workaround of [gnome#67759](https://bugzilla.gnome.org/show_bug.cgi?id=677559) in 0.18</strike>
 
 IBus1
 * ibus-gconf, ibus-dconf is not deprecated at present
