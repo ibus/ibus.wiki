@@ -9,3 +9,4 @@
 * [ibus-m17n](https://github.com/ibus/ibus-m17n/releases)
 * [ibus-libpinyin](https://github.com/libpinyin/ibus-libpinyin/releases)
 * [ibus-kkc](https://github.com/ueno/ibus-kkc/releases)
+* [ibus-typing-booster](https://github.com/mike-fabian/ibus-typing-booster/releases)
