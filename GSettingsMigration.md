@@ -8,9 +8,9 @@
 |ibus-m17n|[Bug](https://github.com/ibus/ibus-m17n/issues/3)||
 |ibus-typing-booster|[Bug](https://github.com/mike-fabian/ibus-typing-booster/issues/27)||
 |ibus-table|[Bug](https://github.com/mike-fabian/ibus-table/issues/4)||
-|ibus-rime|[Bug](https://github.com/rime/ibus-rime/issues/39)||
-|ibus-skk|[Bug](https://github.com/ueno/ibus-skk/issues/61)||
-|ibus-unikey|[Bug](https://github.com/mrlequoctuan/ibus-unikey/issues/12)||
+|ibus-unikey|[Bug](https://github.com/mrlequoctuan/ibus-unikey/issues/12)|Vietnamese engine|
+|ibus-skk|[Bug](https://github.com/ueno/ibus-skk/issues/61)|unclear impact|
+|ibus-rime|[Bug](https://github.com/rime/ibus-rime/issues/39)|Low impact because ibus-libpinyin can be used|
 |ibus-mozc|[Bug](https://github.com/google/mozc/issues/429)|Low impact because ibus-panel settings only|
 |ibus-fep|[Bug](https://github.com/ueno/ibus-fep/issues/19)|Low impact because the direction of lookup window only|
 |ibus-kkc|N/A|Json instead|
