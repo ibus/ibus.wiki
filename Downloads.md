@@ -8,5 +8,6 @@
 * [ibus-hangul](https://github.com/choehwanjin/ibus-hangul/releases)
 * [ibus-m17n](https://github.com/ibus/ibus-m17n/releases)
 * [ibus-libpinyin](https://github.com/libpinyin/ibus-libpinyin/releases)
+* [ibus-libzhuyin](https://github.com/libzhuyin/ibus-libzhuyin/releases)
 * [ibus-kkc](https://github.com/ueno/ibus-kkc/releases)
 * [ibus-typing-booster](https://github.com/mike-fabian/ibus-typing-booster/releases)
