@@ -14,8 +14,8 @@
 |ibus-mozc|[Bug](https://github.com/google/mozc/issues/429)|Low impact because ibus-panel settings only|
 |ibus-fep|[Bug](https://github.com/ueno/ibus-fep/issues/19)|Low impact because the direction of lookup window only|
 |ibus-kkc|N/A|Json instead|
-|ibus-cangjie|N/A|No IBusConfig|
 |ibus-bogo|N/A|Json instead|
+|ibus-cangjie|N/A|No config|
 |ibus-sayura|N/A|No config|
 |ibus-rawcode|N/A|No config|
 |ibus-uniemoji|N/A|No config|
