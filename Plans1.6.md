@@ -8,3 +8,4 @@ These features do not have the compatibility against the current IBus
 * Improve ibus_input_context_set_cursor_location() for multiple monitors besides multiple screens for ZaphodHeads mode
 * Use gtk_widget_set_margin_start|end() instead of set_margin_left|right
 * Delete g_type_init
+* Delete Super-space notification
