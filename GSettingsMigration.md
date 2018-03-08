@@ -4,13 +4,13 @@
 |ibus-chewing|Done|Has GSettings|
 |ibus-mozc|[Done](https://github.com/google/mozc/issues/429)|Low impact because ibus-panel settings only|
 |ibus-rime|[Done](https://github.com/rime/ibus-rime/issues/39)|Low impact because ibus-libpinyin can be used|
+|plasma-desktop|[Done](https://bugs.kde.org/show_bug.cgi?id=389004)||
 |ibus-libpinyin|[Bug](https://github.com/libpinyin/ibus-libpinyin/issues/102)||
 |ibus-libzhuyin|[Bug](https://github.com/libzhuyin/ibus-libzhuyin/issues/45)||
 |ibus-hangul|[Bug](https://github.com/choehwanjin/ibus-hangul/issues/51)||
 |ibus-m17n|[Bug](https://github.com/ibus/ibus-m17n/issues/3)||
 |ibus-typing-booster|[Bug](https://github.com/mike-fabian/ibus-typing-booster/issues/27)||
 |ibus-table|[Bug](https://github.com/mike-fabian/ibus-table/issues/4)||
-|plasma-desktop|[Patch](https://bugs.kde.org/show_bug.cgi?id=389004)||
 |ibus-unikey|[Bug](https://github.com/mrlequoctuan/ibus-unikey/issues/12)|Vietnamese engine|
 |ibus-skk|[Bug](https://github.com/ueno/ibus-skk/issues/61)|unclear impact|
 |ibus-fep|[Bug](https://github.com/ueno/ibus-fep/issues/19)|Low impact because the direction of lookup window only|
