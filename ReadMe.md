@@ -45,19 +45,9 @@ IBus means Intelligent Input Bus. It is an open source input framework for Linux
  * For more detail about the keywords masking, please refer to the handbook of gentoo.
 
 ## Arch Linux ##
-* Get PKGBUILD from below URLs:
-  * ibus http://aur.archlinux.org/packages.php?ID=20064
-  * ibus-pinyin http://aur.archlinux.org/packages.php?ID=20528
-  * ibus-table http://aur.archlinux.org/packages.php?ID=20529 
-  * ibus-chewing http://aur.archlinux.org/packages.php?ID=20567
-  * ibus-anthy http://aur.archlinux.org/packages.php?ID=20566
-
-* Get git PKGBUILD from below URLs:
-  * ibus-git http://aur.archlinux.org/packages.php?ID=19534
-  * ibus-pinyin-git http://aur.archlinux.org/packages.php?ID=19481
-  * ibus-table-git http://aur.archlinux.org/packages.php?ID=19483 
-  * ibus-table-wubi-git http://aur.archlinux.org/packages.php?ID=22122
-  * ibus-extra-phrases-git http://aur.archlinux.org/packages.php?ID=22121
+```
+ $ sudo pacman -S ibus
+```
 
 ## openSUSE 13.1 or later ##
  
