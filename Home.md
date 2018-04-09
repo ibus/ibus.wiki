@@ -62,6 +62,7 @@ We have an #ibus channel on irc.freenode.org for developers.
 * [ibus-pinyin](http://github.com/phuang/ibus-pinyin/tree/master)
 * [ibus-libpinyin](https://github.com/libpinyin)
 * [ibus-typing-booster](https://mike-fabian.github.io/ibus-typing-booster/)
+* [ibus-kmfl](http://kmfl.sourceforge.net/)
 
 ### Groups
 * [Users' group](http://groups.google.com/group/ibus-user)
