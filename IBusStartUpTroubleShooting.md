@@ -13,7 +13,7 @@ But if it does not "just work" then this page is for you. Following sections lis
 See [Start Up Script](#3._Start_Up_Script) for detail.
 
 ## 2.2 Does your imsettings, im-chooser, im-switch, or other input framework selecting mechanism work? ##
-Some distribution like Fedora an Ubuntu have this mechanism so users can change their input frameworks (such as SCIM, IBus, OXIM) , without logging out.
+Some distribution like Fedora and Ubuntu have this mechanism so users can change their input frameworks (such as SCIM, IBus, OXIM) , without logging out.
 If unfortunately, the mechanism does not get along with your DE or WM, then you might need to disable it.
 
 See [Start Up Script](#3._Start_Up_Script) for detail.
