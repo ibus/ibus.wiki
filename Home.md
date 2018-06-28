@@ -59,7 +59,7 @@ We have an #ibus channel on irc.freenode.org for developers.
 * [ibus-m17n](http://github.com/phuang/ibus-m17n/tree/master)
 * [input pad](http://code.google.com/p/input-pad)
 * [pyzy](https://code.google.com/p/pyzy/)
-* [ibus-pinyin](http://github.com/phuang/ibus-pinyin/tree/master)
+* [ibus-pinyin](https://github.com/ibus/ibus-pinyin)
 * [ibus-libpinyin](https://github.com/libpinyin)
 * [ibus-typing-booster](https://mike-fabian.github.io/ibus-typing-booster/)
 * [ibus-kmfl](http://kmfl.sourceforge.net/)
