@@ -14,7 +14,7 @@ The old issues in [https://code.google.com/p/ibus/issues/list](https://code.goog
 * [ibus-table-chinese](https://github.com/mike-fabian/ibus-table-chinese/issues)
 * [ibus-chewing](https://github.com/definite/ibus-chewing/issues)
 * [ibus-anthy](https://github.com/ibus/ibus-anthy/issues)
-* [ibus-hangul](https://github.com/choehwanjin/ibus-hangul/issues)
+* [ibus-hangul](https://github.com/libhangul/ibus-hangul/issues)
 * [ibus-m17n](https://github.com/ibus/ibus-m17n/issues)
 * [ibus-tmpl](https://github.com/ibus/ibus/issues)
 * [ibus-libpinyin](https://github.com/libpinyin/ibus-libpinyin/issues)
