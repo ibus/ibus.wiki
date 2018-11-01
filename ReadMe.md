@@ -15,6 +15,8 @@ IBus means Intelligent Input Bus. It is an open source input framework for Linux
 ```
  $ sudo apt-get install ibus-gtk ibus-qt4 ibus-pinyin
  $ im-switch -s ibus
+or
+ $ im-config -s ibus
  Logout and re-login
 ```
 
