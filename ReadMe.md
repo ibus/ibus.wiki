@@ -6,9 +6,9 @@ Featured
 IBus means Intelligent Input Bus. It is an open source input framework for Linux/Unix OS.
 
 # Install binary packages #
-## Fedora 9 and later ##
+## Fedora 22 and later ##
 ```
- $ yum install ibus\*
+ $ dnf install ibus\*
 ```
 
 ## Ubuntu ##
