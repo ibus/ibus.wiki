@@ -4,7 +4,7 @@ Featured
 
 # 中文 #
 IBus-Table是为基于码表的输入法即所谓的形码开发的输入法框架，常见的形码有郑码、五笔、仓颉、二笔等。
-之所以开发IBus-Table纯粹是为了让Linux的用户能充分享受形码输入的乐趣。当然它远远还没有完美，所以如果你有任何希望或建议，或者发现了bug，请在[issue列表](http://code.google.com/p/ibus/issues) 上填上一个issue，或者直接发邮件给我<acevery@gmail.com>，我会非常高兴听到你的心声的。
+之所以开发IBus-Table纯粹是为了让Linux的用户能充分享受形码输入的乐趣。当然它远远还没有完美，所以如果你有任何希望或建议，或者发现了bug，请在[issue列表](https://github.com/ibus/ibus/issues) 上填上一个issue，或者直接发邮件给我<acevery@gmail.com>，我会非常高兴听到你的心声的。
 
 ## 快捷键 ##
     注意: Ctrl是Ctrl键，Shift_L是左边的Shift键，Shift_R是右边的Shift键，Alt是Alt键，Arrow_Left是指向左边的方向键，Arrow_Right就是指向右边的方向键，同理可知Arrow_Up和Arrow_Down的意思。[1~9]是指从数字键1到数字键9中的任意一个。
