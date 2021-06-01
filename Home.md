@@ -33,7 +33,7 @@ Welcome to IBus project! It is a next generation input framework.
 * [ibus-typing-booster](https://mike-fabian.github.io/ibus-typing-booster/)
 
 ## IRC
-We have an #ibus channel on irc.freenode.org for developers.
+We have an #ibus channel on [Libera.Chat](https://libera.chat/) for developers.
 
 ## Screen shots
 ![](http://ibus.github.io/images/1.png)
