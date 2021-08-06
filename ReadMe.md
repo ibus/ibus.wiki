@@ -1,7 +1,3 @@
-Read me at first
-
-Featured
-
 # What is ibus #
 IBus means Intelligent Input Bus. It is an open source input framework for Linux/Unix OS.
 
