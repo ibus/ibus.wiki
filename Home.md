@@ -9,7 +9,7 @@ Welcome to IBus project! It is a next generation input framework.
 
 ## Document
 * [IBus 1.5 API References](http://ibus.github.io/docs/ibus-1.5/index.html)
-* [IBus Python API References](https://lazka.github.io/pgi-docs/)
+* [IBus Python API References](https://lazka.github.io/pgi-docs/#IBus-1.0)
 * [IBus 1.4 API References (Old version)](http://ibus.github.io/docs/ibus-1.4/index.html)
 
 ## Quick links
