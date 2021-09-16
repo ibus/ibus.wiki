@@ -17,6 +17,11 @@ ibus-typing-booster
 |Spellchecking error|Different color (default red)|![Spellchecking error](https://mfabian.fedorapeople.org/misc/Wayland-Preedit-Colors/ibus-typing-booster-spellchecking-failure.png)|When the preedit fails spellchecking, it is displayed in a different color. [Video showing spellchecking the preedit](https://mike-fabian.github.io/ibus-typing-booster/videos/user-docs/spellchecking-preedit-and-candidate-list.webm)|
 |Incomplete compose sequence|Optionally different color|![Incomplete compose sequence](https://mfabian.fedorapeople.org/misc/Wayland-Preedit-Colors/ibus-typing-booster-compose-part-of-preedit.png)|When typing a compose sequence inside the preedit, it can be confusing if it looks exactly like the rest of the preedit, especially because the leading Multi_key · is hidden when the next key is typed. I.e. when inserting a “œ” into “sur” to make it “sœur”, after typing `Multi_key` `o` the preedit shows “sour” and if the “o” looks exactly like the rest of the preedit it is confusing. [Video showing color for incomplete compose sequences](https://mike-fabian.github.io/ibus-typing-booster/videos/user-docs/optional-color-for-the-compose-preedit.webm)|
 
+ibus-table
+|Name|Attribute|Image|Description|
+|:---|:---|:---|:---|
+|Preedit with “pre-committed” parts|The “pre-committed” parts have different color|![Preedit with 3 parts, two of them pre-committed, oneone still in edit](https://mfabian.fedorapeople.org/misc/Wayland-Preedit-Colors/ibus-table-preedit-with-committed-parts.png)||
+
 ibus-hangul
 
 ibus-libpinyin
