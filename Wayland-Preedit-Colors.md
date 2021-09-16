@@ -23,8 +23,12 @@ ibus-table
 |Preedit with “pre-committed” parts|The “pre-committed” parts have different color|![Preedit with 3 parts, two of them pre-committed, oneone still in edit](https://mfabian.fedorapeople.org/misc/Wayland-Preedit-Colors/ibus-table-preedit-with-committed-parts.png)|This shows a preedit where the left character (red) has been already pre-committed (but not fully committed, it is still in preedit), the right character (green) as well. The cursor has been moved back into the middle and a character has been inserted which is still in edit (the candidate has not been finalized). This is a feature used by some Chinese input methods like Wubi to write a (possibly very long) string into the preedit and get a new key sequence defined in the end to type that string easily in future. To do this, it is sometimes necessary to write a Chinese character and “pre-commit” it and then add more Chinese characters to the preedit and only really commit the preedit when all is finished.|
 |Preedit with invalid input part|The “invalid” part has a different color|![Preedit with invalid part](https://mfabian.fedorapeople.org/misc/Wayland-Preedit-Colors/ibus-table-preedit-with-invalid-part.png)|For some Chinese input methods, e.g. [Cangjie](https://en.wikipedia.org/wiki/Cangjie_input_method) there are key sequences which are valid and others which are not because they do not produce any Chinese character. The key(s) typed which made the sequence invalid are shown in a different color (here purple). That helps when learning the correct sequences.|
 
+ibus-m17n
+|Name|Attribute|Image|Description|
+|:---|:---|:---|:---|
+|Normal input| No styling by default, optionally underline and/or foreground and background colors| |ibus-m17n only does very simple, straightforward transliterations. Therefore, it is usually not necessary to style the preedit in any way at all. Movements in the preedit with the arrow keys are not possible, the only way a not committed preedit can still be changed is with BackSpace. As one can do no special things at all in the preedit, any kind of styline is kind of useless. I think even an underline is already “too much”, it doesn’t help with anything it is just a bit distracting. As ibus-m17n input methods are so simple transliterations, they feel basically like keyboard layouts, no styling necessary. Nevertheless ibus-m17n does have options to use different types of underlines and/or foreground and background colours for the preedit. A few users might like that, but I guess most use the default with no styling at all which is probably best for ibus-m17n.|
+
 ibus-hangul
 
 ibus-libpinyin
 
-ibus-m17n
