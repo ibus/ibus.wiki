@@ -20,7 +20,7 @@ ibus-typing-booster
 ibus-table
 |Name|Attribute|Image|Description|
 |:---|:---|:---|:---|
-|Preedit with “pre-committed” parts|The “pre-committed” parts have different color|![Preedit with 3 parts, two of them pre-committed, oneone still in edit](https://mfabian.fedorapeople.org/misc/Wayland-Preedit-Colors/ibus-table-preedit-with-committed-parts.png)||
+|Preedit with “pre-committed” parts|The “pre-committed” parts have different color|![Preedit with 3 parts, two of them pre-committed, oneone still in edit](https://mfabian.fedorapeople.org/misc/Wayland-Preedit-Colors/ibus-table-preedit-with-committed-parts.png)|This shows a preedit where the left character (red) has been already committed to preedit, the right character (green) as well. The cursor has been moved back into the middle and a character has been inserted which is still in edit| 
 
 ibus-hangul
 
