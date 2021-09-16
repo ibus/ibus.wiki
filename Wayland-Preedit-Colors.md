@@ -9,10 +9,12 @@ ibus-anthy
 |ActiveSegment|BG(200, 200, 240)|![ActiveSegment for ibus-anthy](http://ibus.github.io/images/anthy-preedit-active.png)|Active segment's background is drawn a purple color.|
 |ActiveSegment|FG(0, 0, 0)|![ActiveSegment for ibus-anthy](http://ibus.github.io/images/anthy-preedit-active.png)|Active segment's string is drawn a black color.|
 
+ibus-typing-booster
+|Name|Attribute|Image|Description|
+|:---|:---|:---|:---|
+
 ibus-hangul
 
 ibus-libpinyin
 
 ibus-table
-
-ibus-typing-booster
