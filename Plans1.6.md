@@ -11,3 +11,4 @@ These features do not have the compatibility against the current IBus
 * DONE ~~Delete Super-space notification~~
 * Delete IBusXEvent
 * EngineProxy sends the object name in FocusIn to remember the input mode and client name in FocusIn to distinguish gtk2/gtk3/gtk4
+* [Wayland preedit colors](WaylandPreeditColors)
