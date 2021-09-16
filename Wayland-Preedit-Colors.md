@@ -26,4 +26,4 @@ ibus-hangul
 
 ibus-libpinyin
 
-ibus-table
+ibus-m17n
