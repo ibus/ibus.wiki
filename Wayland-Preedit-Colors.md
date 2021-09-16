@@ -13,7 +13,7 @@ ibus-typing-booster
 |Name|Attribute|Image|Description|
 |:---|:---|:---|:---|
 |Typed part of preedit|underline single/double/low/none|![Normal preedit](https://mfabian.fedorapeople.org/misc/Wayland-Preedit-Colors/ibus-typing-booster-normal-preedit.png)|The part of the preedit the user has actually typed. No underline is useful to emulate the default style of ibus-m17n and also to make the preedit less distracting if Typing Booster is configured to show candidates only on request|
-|Inline completion|No underline, different colour|![Inline completion](https://mfabian.fedorapeople.org/misc/Wayland-Preedit-Colors/ibus-typing-booster-inline-completion.png)|The part of the preedit already typed by the user looks “normal”, the suggested completion has no underline and a different color (Medium gray by default because this works on light and dark backgrounds)|
+|Inline completion|No underline, different colour|![Inline completion](https://mfabian.fedorapeople.org/misc/Wayland-Preedit-Colors/ibus-typing-booster-inline-completion.png)|The part of the preedit already typed by the user looks “normal”, the suggested completion has no underline and a different color (Medium gray by default because this works on light and dark backgrounds). [Video showing inline completion](https://mike-fabian.github.io/ibus-typing-booster/videos/user-docs/inline-completion.webm)|
 |Spellchecking error|Different color (default red)|![Spellchecking error](https://mfabian.fedorapeople.org/misc/Wayland-Preedit-Colors/ibus-typing-booster-spellchecking-failure.png)|When the preedit fails spellchecking, it is displayed in a different color|
 
 ibus-hangul
