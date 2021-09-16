@@ -14,3 +14,5 @@ ibus-hangul
 ibus-libpinyin
 
 ibus-typing-booster
+
+ibus-table
