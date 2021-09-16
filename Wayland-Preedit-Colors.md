@@ -12,7 +12,7 @@ ibus-anthy
 ibus-typing-booster
 |Name|Attribute|Image|Description|
 |:---|:---|:---|:---|
-|Typed part of preedit|underline single/double/low/none||The part of the preedit the user has actually typed. No underline is useful to emulate the default style of ibus-m17n|
+|Typed part of preedit|underline single/double/low/none|![Normal preedit](https://mfabian.fedorapeople.org/misc/Wayland-Preedit-Colors/ibus-typing-booster-normal-preedit.png)|The part of the preedit the user has actually typed. No underline is useful to emulate the default style of ibus-m17n|
 
 ibus-hangul
 
