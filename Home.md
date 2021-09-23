@@ -63,7 +63,7 @@ We have an #ibus channel on [Libera.Chat](https://libera.chat/) for developers.
 * [ibus-pinyin](https://github.com/ibus/ibus-pinyin)
 * [ibus-libpinyin](https://github.com/libpinyin)
 * [ibus-typing-booster](https://mike-fabian.github.io/ibus-typing-booster/)
-* [ibus-kmfl](http://kmfl.sourceforge.net/)
+* [ibus-kmfl / keyman](https://github.com/keymanapp/keyman/)
 * [ibus-teni](https://github.com/teni-ime/ibus-teni)
 
 ### Groups
