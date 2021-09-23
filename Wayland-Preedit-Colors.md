@@ -29,6 +29,11 @@ ibus-m17n
 |Normal input| No styling by default, optionally underline and/or foreground and background colors|![Hindi itrans with underline preedit](https://mfabian.fedorapeople.org/misc/Wayland-Preedit-Colors/ibus-m17n-underline.png)|ibus-m17n only does very simple, straightforward transliterations. Therefore, it is usually not necessary to style the preedit in any way at all. Movements in the preedit with the arrow keys are not possible, the only way a not committed preedit can still be changed is with BackSpace. As one can do no special things at all in the preedit, any kind of styling is kind of useless. I think even an underline is already “too much”, it doesn’t help with anything it is just a bit distracting. As ibus-m17n input methods are so simple transliterations, they feel basically like keyboard layouts, no styling necessary. Nevertheless ibus-m17n does have options to use different types of underlines and/or foreground and background colours for the preedit. A few users might like that, but I guess most use the default with no styling at all which is probably best for ibus-m17n. Line 2 in the screenshot shows typing “Namaste” with m17n:hi:itrans with the optional underline. Line 1 in the screenshot shows how it would look by default (on Xorg, Wayland currently forces the underline). The underline is not helpful here.|
 
 ibus-hangul
+|Name|Attribute|Image|Description|
+|:---|:---|:---|:---|
+|InternalPreeditString|IBUS_ATTR_UNDERLINE_SINGLE|No image|The internal preedit string has a single underline.|
+|ComposingSyllable|FG(255, 255, 255)|![ComposingSyllable for ibus-hangul](https://pwu.fedorapeople.org/screenshots/ibus_color/ibus-hangul-composing.png)|Composing syllable's foreground is drawn a white color.|
+|ComposingSyllable|BG(0, 0, 0)|![ComposingSyllable for ibus-hangul](https://pwu.fedorapeople.org/screenshots/ibus_color/ibus-hangul-composing.png)|Composing syllable's background is drawn a black color.|
 
 ibus-libpinyin
 
