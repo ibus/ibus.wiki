@@ -39,8 +39,6 @@ ibus-libpinyin
 |Name|Attribute|Image|Description|
 |:---|:---|:---|:---|
 |Normal Preedit|IBUS_ATTR_UNDERLINE_SINGLE|![Normal preedit](https://pwu.fedorapeople.org/screenshots/ibus_color/ibus-libpinyin-preedit.png)|The normal preedit string has a single underline.|
-|User Candidate|FG(0, 0, 239)|![User candidate](https://pwu.fedorapeople.org/screenshots/ibus_color/ibus-libpinyin-candidates.png) ![Enlarged User candidate](https://pwu.fedorapeople.org/screenshots/ibus_color/ibus-libpinyin-candidates2.png)|The third and fourth candidates are user candidates. The user candidate's foreground is drawn a blue color.|
-|Punctuation Candidate|FG(0, 68, 102)|No image|The punctuation candidate's foreground is drawn a dark blue color.|
 
 
 # Current engine's candidate color on the candidate popup window
@@ -48,3 +46,9 @@ Common engine color
 |Name|Attribute|Image|Description|
 |:---|:---|:---|:---|
 |ActiveCandidate|ibus_lookup_table_get_cursor_in_page()|![Active candiate for ibus-anthy](http://ibus.github.io/images/common-lookup-active.png)|Active candidate is drawn with a selected text color of GTK's widget color.|
+
+ibus-libpinyin
+|Name|Attribute|Image|Description|
+|:---|:---|:---|:---|
+|User Candidate|FG(0, 0, 239)|![User candidate](https://pwu.fedorapeople.org/screenshots/ibus_color/ibus-libpinyin-candidates.png) ![Enlarged User candidate](https://pwu.fedorapeople.org/screenshots/ibus_color/ibus-libpinyin-candidates2.png)|The third and fourth candidates are user candidates. The user candidate's foreground is drawn a blue color.|
+|Punctuation Candidate|FG(0, 68, 102)|No image|The punctuation candidate's foreground is drawn a dark blue color.|
