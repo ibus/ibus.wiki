@@ -51,4 +51,4 @@ ibus-libpinyin
 |Name|Attribute|Image|Description|
 |:---|:---|:---|:---|
 |User Candidate|FG(0, 0, 239)|![User candidate](https://pwu.fedorapeople.org/screenshots/ibus_color/ibus-libpinyin-candidates.png) ![Enlarged User candidate](https://pwu.fedorapeople.org/screenshots/ibus_color/ibus-libpinyin-candidates2.png)|The third and fourth candidates are user candidates. The user candidate's foreground is drawn a blue color.|
-|Punctuation Candidate|FG(0, 68, 102)|No image|The punctuation candidate's foreground is drawn a dark blue color.|
+|Punctuation Candidate|FG(0, 68, 102)|No image (TBD)|The punctuation candidate's foreground is drawn a dark blue color.|
