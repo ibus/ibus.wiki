@@ -59,7 +59,7 @@ ibus-typing-booster does not use colors in the candidate list by default, but op
 
 |Name|Attribute|Image|Description|
 |:---|:---|:---|:---|
-|User candidate| black |![Normal preedit](https://mfabian.fedorapeople.org/misc/Wayland-Colors/ibus-typing-booster-colors-in-candidate-list.png)|A candidate which has been typed by the user before|
-|Dictionary candidate| gray |![Normal preedit](https://mfabian.fedorapeople.org/misc/Wayland-Colors/ibus-typing-booster-colors-in-candidate-list-dictionary.png)|A candidate which has never been typed before but exists in a dictionary|
-|Spellchecking candidate| red |![Normal preedit](https://mfabian.fedorapeople.org/misc/Wayland-Colors/ibus-typing-booster-colors-in-candidate-list-spellcheck.png)|A candidate suggesting a spelling correction|
+|User candidate| black |![Normal preedit](https://mfabian.fedorapeople.org/misc/Wayland-Colors/ibus-typing-booster-colors-in-candidate-list.png)|A candidate which has been typed by the user before is black, two candidates from the dictionaries are gray, 3 spell checking candidates are red|
+|Dictionary candidate| gray |![Normal preedit](https://mfabian.fedorapeople.org/misc/Wayland-Colors/ibus-typing-booster-colors-in-candidate-list-dictionary.png)|A candidate which has been typed before is black, 5 candidates form the French dictionary are gray.|
+|Spellchecking candidate| red |![Normal preedit](https://mfabian.fedorapeople.org/misc/Wayland-Colors/ibus-typing-booster-colors-in-candidate-list-spellcheck.png)|Candidates suggesting a different spelling are red.|
 
