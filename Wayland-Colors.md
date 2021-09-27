@@ -52,3 +52,14 @@ ibus-libpinyin
 |:---|:---|:---|:---|
 |User Candidate|FG(0, 0, 239)|![User candidate](https://pwu.fedorapeople.org/screenshots/ibus_color/ibus-libpinyin-candidates.png) ![Enlarged User candidate](https://pwu.fedorapeople.org/screenshots/ibus_color/ibus-libpinyin-candidates2.png)|The third and fourth candidates are user candidates. The user candidate's foreground is drawn a blue color.|
 |Punctuation Candidate|FG(0, 68, 102)|No image (TBD)|The punctuation candidate's foreground is drawn a dark blue color.|
+
+ibus-typing-booster
+
+ibus-typing-booster does not use colors in the candidate list by default, but optionally one can choose different colors for 3 types of candidates. It can be very useful to use these colors to see for what reason certain candidates show up. In the examples shown below, it helps to see whether a word has been typed before, whether an accent insensitive completion of the typed word appears to be in the French or English dictionaries, or whether hunspell would offer a spellchecking correction for the typed word.
+
+|Name|Attribute|Image|Description|
+|:---|:---|:---|:---|
+|User candidate| black |![Normal preedit](https://mfabian.fedorapeople.org/misc/Wayland-Colors/ibus-typing-booster-colors-in-candidate-list.png)|A candidate which has been typed by the user before|
+|Dictionary candidate| gray |![Normal preedit](https://mfabian.fedorapeople.org/misc/Wayland-Colors/ibus-typing-booster-colors-in-candidate-list-dictionary.png)|A candidate which has never been typed before but exists in a dictionary|
+|Spellchecking candidate| red |![Normal preedit](https://mfabian.fedorapeople.org/misc/Wayland-Colors/ibus-typing-booster-colors-in-candidate-list-spellcheck.png)|A candidate suggesting a spelling correction|
+
