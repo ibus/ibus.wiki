@@ -45,7 +45,7 @@ ibus-libpinyin
 |Key|Attribute|IBus RGB color|Description|
 |:---|:---|:---|:---|
 |IBUS_ATTR_PREEDIT_NONE|no underlines and normal colors|N/A|A preedit string has no underlines and does not change colors. (M17N and Typing-booster)|
-|IBUS_ATTR_PREEDIT_WHOLE|single underline|#000000|Most language engines wish to draw underline in the whole the typed preedit string except for the prediction string. (Chinese, Japanese, Typing-booster)|
+|IBUS_ATTR_PREEDIT_WHOLE|single underline|#000000|Most language engines wish to draw underline in the typed whole preedit string except for the prediction string. (Chinese, Japanese, Typing-booster)|
 |IBUS_ATTR_PREEDIT_ACTIVE|foreground color and background color|FG#000000, BG#C8C8F0|Modifying an active segment is distinguished against whole the preedit text. (Hangul, Japanese)|
 |IBUS_ATTR_PREEDIT_PREDICTION|foreground color|#7F7F7F|A prediction string can be appended after the typed string. (Typing-booster)|
 |IBUS_ATTR_PREEDIT_PREFIX|foreground color|#F90F0F|A prefix string can be an informative color. (Table)|
