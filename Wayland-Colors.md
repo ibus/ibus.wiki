@@ -42,16 +42,16 @@ ibus-libpinyin
 
 
 ## Proposal semantic enum values for IBus preedit colors in Wayland
-|Key|Attribute|Description|
-|:---|:---|:---|
-|IBUS_ATTR_PREEDIT_NONE|no underlines and normal colors|A preedit string has no underlines and does not change colors. (M17N and Typing-booster)|
-|IBUS_ATTR_PREEDIT_WHOLE|single underline|Most language engines wish to draw underline in the whole the typed preedit string except for the prediction string. (Chinese, Japanese, Typing-booster)|
-|IBUS_ATTR_PREEDIT_ACTIVE|foreground color and background color|Modifying an active segment is distinguished against whole the preedit text. (Hangul, Japanese)|
-|IBUS_ATTR_PREEDIT_PREDICTION|foreground color|A prediction string can be appended after the typed string. (Typing-booster)|
-|IBUS_ATTR_PREEDIT_PREFIX|foreground color|A prefix string can be an informative color. (Table)|
-|IBUS_ATTR_PREEDIT_SUFFIX|foreground color|A suffix string can be an informative color. (Table)|
-|IBUS_ATTR_PREEDIT_ERROR_SPELLING|foreground color|An detected typo could be an error color with a spelling check or the word could not be found in a dictionary. The underline color also might be more visible.  (Typing-booster, Table)|
-|IBUS_ATTR_PREEDIT_ERROR_COMPOSE|foreground color|A wrong compose key could be an error color. (Typing-booster)|
+|Key|Attribute|IBus RGB color|Description|
+|:---|:---|:---|:---|
+|IBUS_ATTR_PREEDIT_NONE|no underlines and normal colors|N/A|A preedit string has no underlines and does not change colors. (M17N and Typing-booster)|
+|IBUS_ATTR_PREEDIT_WHOLE|single underline|#000000|Most language engines wish to draw underline in the whole the typed preedit string except for the prediction string. (Chinese, Japanese, Typing-booster)|
+|IBUS_ATTR_PREEDIT_ACTIVE|foreground color and background color|FG#000000, BG#C8C8F0|Modifying an active segment is distinguished against whole the preedit text. (Hangul, Japanese)|
+|IBUS_ATTR_PREEDIT_PREDICTION|foreground color|#7F7F7F|A prediction string can be appended after the typed string. (Typing-booster)|
+|IBUS_ATTR_PREEDIT_PREFIX|foreground color|#F90F0F|A prefix string can be an informative color. (Table)|
+|IBUS_ATTR_PREEDIT_SUFFIX|foreground color|#1EDC1A|A suffix string can be an informative color. (Table)|
+|IBUS_ATTR_PREEDIT_ERROR_SPELLING|foreground color|#A40000|An detected typo could be an error color with a spelling check or the word could not be found in a dictionary. The underline color also might be more visible.  (Typing-booster, Table)|
+|IBUS_ATTR_PREEDIT_ERROR_COMPOSE|foreground color|#FF00FF|A wrong compose key could be an error color. (Typing-booster)|
 
 
 # Current engine's candidate color on the candidate popup window
