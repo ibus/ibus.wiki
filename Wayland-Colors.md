@@ -81,6 +81,6 @@ ibus-typing-booster does not use colors in the candidate list by default, but op
 |Key|Attribute|IBus RGB color|Description|
 |:---|:---|:---|:---|
 |IBUS_ATTR_LOOKUP_NONE|no underlines and normal colors|N/A|normal candidates have no underlines and does not change colors. (All)|
-|IBUS_ATTR_LOOKUP_USER|foreground color|#0000EF|User typed the candidate previously or the candidate is pulled from a user dict. (Chinese, Typing-booster)|
-|IBUS_ATTR_LOOKUP_SYSTEM_ALTERNATE|foreground color|Gray|The candidates are pulled from an alternate dictionary likes another language one. (Typing-booster)|
+|IBUS_ATTR_LOOKUP_USER_DICT|foreground color|#0000EF|User typed the candidate previously or the candidate is pulled from a user dict. (Chinese, Typing-booster)|
+|IBUS_ATTR_LOOKUP_SYSTEM_ALTERNATE|foreground color|Gray|The candidates are pulled from an alternate dictionary likes another language one. (Chinese, Typing-booster)|
 |IBUS_ATTR_LOOKUP_SUGGESTION|foreground color|Red|The candidates do not match with the user preedit string but they are proposed with new spelling checks. (Typing-booster)|
