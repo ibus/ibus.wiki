@@ -12,7 +12,7 @@ ibus-anthy
 ibus-typing-booster
 |Name|Attribute|Image|Description|
 |:---|:---|:---|:---|
-|Typed part of preedit|underline single/double/low/none (Default is underline single)|![Normal preedit](https://mfabian.fedorapeople.org/misc/Wayland-Preedit-Colors/ibus-typing-booster-normal-preedit.png)|The part of the preedit the user has actually typed. Default is underline. But no underline can be useful to emulate the default style of ibus-m17n and also to make the preedit less distracting if Typing Booster is configured to show candidates only on request. I don’t need the double underline and the low underline. In most cases, the “low” underline looks identical to the single underline anyway.|
+|Typed part of preedit|underline single/double/low/none (Default is underline single)|![Normal preedit](https://mfabian.fedorapeople.org/misc/Wayland-Preedit-Colors/ibus-typing-booster-normal-preedit.png)|The part of the preedit the user has actually typed. Default is underline. But no underline can be useful to emulate the default style of ibus-m17n and also to make the preedit less distracting if Typing Booster is configured to show candidates only on request|
 |Inline completion|No underline, different colour, default is gray: FG(127,127,127)|![Inline completion](https://mfabian.fedorapeople.org/misc/Wayland-Preedit-Colors/ibus-typing-booster-inline-completion.png)|The part of the preedit already typed by the user looks “normal”, the suggested completion has no underline and a different color (Medium gray by default because this works on light and dark backgrounds but it is user configurable). [Video showing inline completion](https://mike-fabian.github.io/ibus-typing-booster/videos/user-docs/inline-completion.webm)|
 |Spellchecking error|Different color, default is red FG(164,0,0)|![Spellchecking error](https://mfabian.fedorapeople.org/misc/Wayland-Preedit-Colors/ibus-typing-booster-spellchecking-failure.png)|When the preedit fails spellchecking, it is displayed in a different color. [Video showing spellchecking the preedit](https://mike-fabian.github.io/ibus-typing-booster/videos/user-docs/spellchecking-preedit-and-candidate-list.webm)|
 |Incomplete compose sequence|Optionally different color, default optional color is gray FG(127,127,127)|![Incomplete compose sequence](https://mfabian.fedorapeople.org/misc/Wayland-Preedit-Colors/ibus-typing-booster-compose-part-of-preedit.png)|When typing a compose sequence inside the preedit, it can be confusing if it looks exactly like the rest of the preedit, especially because the leading Multi_key · is hidden when the next key is typed. I.e. when inserting a “œ” into “sur” to make it “sœur”, after typing `Multi_key` `o` the preedit shows “sour” and if the “o” looks exactly like the rest of the preedit it is confusing. [Video showing color for incomplete compose sequences](https://mike-fabian.github.io/ibus-typing-booster/videos/user-docs/optional-color-for-the-compose-preedit.webm)|
@@ -39,6 +39,19 @@ ibus-libpinyin
 |Name|Attribute|Image|Description|
 |:---|:---|:---|:---|
 |Normal Preedit|IBUS_ATTR_UNDERLINE_SINGLE|![Normal preedit](https://pwu.fedorapeople.org/screenshots/ibus_color/ibus-libpinyin-preedit.png)|The normal preedit string has a single underline.|
+
+
+## Proposal semantic enum values for IBus preedit colors in Wayland
+|Key|Attribute|Description|
+|:---|:---|:---|
+|IBUS_ATTR_PREEDIT_NONE|no underlines and normal colors|A preedit string has no underlines and does not change colors. (M17N and Typing-booster)|
+|IBUS_ATTR_PREEDIT_WHOLE|single underline|Most language engines wish to draw underline in the whole the typed preedit string except for the prediction string. (Chinese, Japanese, Typing-booster)|
+|IBUS_ATTR_PREEDIT_ACTIVE|foreground color and background color|Modifying an active segment is distinguished against whole the preedit text. (Hangul, Japanese)|
+|IBUS_ATTR_PREEDIT_PREDICTION|foreground color|A prediction string can be appended after the typed string. (Typing-booster)|
+|IBUS_ATTR_PREEDIT_PREFIX|foreground color|A prefix string can be an informative color. (Table)|
+|IBUS_ATTR_PREEDIT_SUFFIX|foreground color|A suffix string can be an informative color. (Table)|
+|IBUS_ATTR_PREEDIT_ERROR_SPELLING|foreground color|An detected typo could be an error color with a spelling check or the word could not be found in a dictionary. The underline color also might be more visible.  (Typing-booster, Table)|
+|IBUS_ATTR_PREEDIT_ERROR_COMPOSE|foreground color|A wrong compose key could be an error color. (Typing-booster)|
 
 
 # Current engine's candidate color on the candidate popup window
