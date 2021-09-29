@@ -63,8 +63,8 @@ Common engine color
 ibus-libpinyin
 |Name|Attribute|Image|Description|
 |:---|:---|:---|:---|
-|User Candidate|FG(0, 0, 239)|![User candidate](https://pwu.fedorapeople.org/screenshots/ibus_color/ibus-libpinyin-candidates.png) ![Enlarged User candidate](https://pwu.fedorapeople.org/screenshots/ibus_color/ibus-libpinyin-candidates2.png)|The third and fourth candidates are user candidates. The user candidate's foreground is drawn a blue color.|
-|Punctuation Candidate|FG(0, 68, 102)|No image (TBD)|The punctuation candidate's foreground is drawn a dark blue color.|
+|User Candidate|FG(0, 0, 239)|![User candidate](https://pwu.fedorapeople.org/screenshots/ibus_color/ibus-libpinyin-candidates.png) ![Enlarged User candidate](https://pwu.fedorapeople.org/screenshots/ibus_color/ibus-libpinyin-candidates2.png)|The user candidate is from user dictionary, and can be deleted from the dictionary. The third and fourth candidates are user candidates. The user candidate's foreground is drawn a blue color.|
+|Punctuation Candidate|FG(0, 68, 102)|No image (TBD)|The punctuation candidate is used when input the punctuation character. The punctuation candidate's foreground is drawn a dark blue color.|
 
 ibus-typing-booster
 
