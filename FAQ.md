@@ -3,24 +3,18 @@ Frequently Asked Questions
 Featured
 
 # ibus #
-## My IBus tray icon is missing! ##
-If you are using Ubuntu, this problem comes from Ubuntu specific patch.
+## git master repository is not found ##
+The default branch has been renamed!
 
-https://bugs.launchpad.net/ubuntu/+source/ibus/+bug/875435
+master is now named main
 
-Try the following command:
+If you have a local clone, you can update it by running the following commands.
+
 ```
-ibus-daemon -drx
-```
-
-## I cannot use IBus on Kubuntu! ##
-This is a packaging bug of Ubuntu.
-
-https://bugs.launchpad.net/ubuntu/+source/ibus/+bug/854333
-
-You can use the following command as a workaround:
-```
-sudo apt-get install gnome-icon-theme
+git branch -m master main
+git fetch origin
+git branch -u origin/main main
+git remote set-head origin -a
 ```
 
 # ibus-pinyin #
