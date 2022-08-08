@@ -32,6 +32,7 @@ Welcome to IBus project! It is a next generation input framework.
 * [opencc](https://github.com/BYVoid/OpenCC)
 * [ibus-libpinyin](https://github.com/libpinyin)
 * [ibus-typing-booster](https://mike-fabian.github.io/ibus-typing-booster/)
+* [IBus-Braille](https://zendalona.com/ibus-braille/)
 
 ## IRC
 We have an #ibus channel on [Libera.Chat](https://libera.chat/) for developers.
@@ -65,6 +66,7 @@ We have an #ibus channel on [Libera.Chat](https://libera.chat/) for developers.
 * [ibus-typing-booster](https://mike-fabian.github.io/ibus-typing-booster/)
 * [ibus-kmfl / keyman](https://github.com/keymanapp/keyman/)
 * [ibus-teni](https://github.com/teni-ime/ibus-teni)
+* [ibus-braille](https://github.com/zendalona/ibus-braille)
 
 ### Groups
 * [Users' group](http://groups.google.com/group/ibus-user)
