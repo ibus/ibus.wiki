@@ -1,11 +1,13 @@
 |IBus Phase|IBus version example|Fedora Phase|
 |:---|:---|:---|
-|IBus Alpha Release|ibus-1.5.29-alpha1|Fedora Development term|
-|IBus Alpha Release|ibus-1.5.29-alpha10|Fedora Completion deadline|
-|IBus Beta Release|ibus-1.5.29-beta1|Fedora Code Complete Deadline|
-|IBus Beta Release|ibus-1.5.29-beta10|Fedora Beta Release|
-|IBus Beta Release|ibus-1.5.29-beta20|Fedora Final Freeze|
-|IBus GA Release|ibus-1.5.29|Fedora Final Target date (GA)|
+|IBus Beta Release|ibus-1.5.29-beta1|Fedora Development term|
+|IBus Beta Release|ibus-1.5.29-beta10|Fedora Completion deadline|
+|IBus RC Release|ibus-1.5.29-rc1|Fedora Code Complete Deadline|
+|IBus RC Release|ibus-1.5.29-rc10|Fedora Beta Release|
+|IBus RC Release|ibus-1.5.29-rc20|Fedora Final Freeze|
+|IBus RC Release|ibus-1.5.29-rc30|Fedora Final Target date (GA)|
+|IBus GA Release|ibus-1.5.29|Fedora updates|
 
-* IBus Alpha Release doesn't fix the new features (May delete the releases after Beta or GA is released)
-* IBus Beta Release fix the new features and focus on bug fixes
+* IBus Beta Release doesn't commit the new features (May delete the releases after IBus RC or GA is released)
+* IBus RC Release commit the new features and focus on bug fixes, translations
+* IBus GA Release completes the features, bug fixes, translations
