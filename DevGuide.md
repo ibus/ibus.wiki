@@ -12,6 +12,7 @@ Phase-Implementation
 * anthy  _*(if want to build anthy engine)*_
 * python-enchant & hunspell-en  _*(if want to build pinyin engine or enchant demo engine)*_
 * libhangul _*(if want to build hangul engine)*_
+* pyzy _*(if you want to build pinyin engine)*_
 
 ## Build & Install ibus ##
 ```
