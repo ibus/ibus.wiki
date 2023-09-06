@@ -46,7 +46,7 @@ ibus-libpinyin
 |:---|:---|:---|:---|
 |IBUS_ATTR_PREEDIT_NONE|no underlines and normal colors|N/A|A preedit string has no underlines and does not change colors. (M17N and Typing-booster)|
 |IBUS_ATTR_PREEDIT_WHOLE|single underline|#000000|Most language engines wish to draw underline in the typed whole preedit string except for the prediction string. (Chinese, Japanese, Typing-booster)|
-|IBUS_ATTR_PREEDIT_ACTIVE|foreground color and background color|FG#000000, BG#C8C8F0|Modifying an active segment is distinguished against whole the preedit text. (Hangul, Japanese)|
+|IBUS_ATTR_PREEDIT_SELECTION|foreground color and background color|FG#000000, BG#C8C8F0|Modifying an active segment is distinguished against whole the preedit text. (Hangul, Japanese)|
 |IBUS_ATTR_PREEDIT_PREDICTION|foreground color|#7F7F7F|A prediction string can be appended after the typed string. (Typing-booster)|
 |IBUS_ATTR_PREEDIT_PREFIX|foreground color|#F90F0F|A prefix string can be an informative color. (Table)|
 |IBUS_ATTR_PREEDIT_SUFFIX|foreground color|#1EDC1A|A suffix string can be an informative color. (Table)|
@@ -81,6 +81,7 @@ ibus-typing-booster does not use colors in the candidate list by default, but op
 |Key|Attribute|IBus RGB color|Description|
 |:---|:---|:---|:---|
 |IBUS_ATTR_LOOKUP_NONE|no underlines and normal colors|N/A|normal candidates have no underlines and does not change colors. (All)|
+|IBUS_ATTR_LOOKUP_SELECTION|foreground color|System color|Selected candidate. The system color is pulled from GTK_STATE_FLAG_SELECTED flag in GTK lookup table. (All)|
 |IBUS_ATTR_LOOKUP_USER_DICT|foreground color|#0000EF|User typed the candidate previously or the candidate is pulled from a user dict. (Chinese, Typing-booster)|
 |IBUS_ATTR_LOOKUP_SYSTEM_ALTERNATE|foreground color|Gray|The candidates are pulled from an alternate dictionary likes another language one. (Chinese, Typing-booster)|
 |IBUS_ATTR_LOOKUP_SUGGESTION|foreground color|Red|The candidates do not match with the user preedit string but they are proposed with new spelling checks. (Typing-booster)|
