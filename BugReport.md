@@ -21,3 +21,4 @@ The old issues in [https://code.google.com/p/ibus/issues/list](https://code.goog
 * [ibus-libzhuyin](https://github.com/libzhuyin/ibus-libzhuyin/issues)
 * [ibus-kkc](https://github.com/ueno/ibus-kkc/issues)
 * [ibus-typing-booster](https://github.com/mike-fabian/ibus-typing-booster/issues)
+* [ibus-keyman](https://github.com/keymanapp/keyman/issues)
