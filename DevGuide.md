@@ -98,3 +98,25 @@ or
  # old X application
  $ XMODIFIERS="@im=ibus" xterm
 ```
+
+## Debug an ibus engine
+
+Once the engine (taking ibus-libpinyin as an example) is built, first kill any running system engine, if any:
+
+```
+pkill -f ibus-engine-libpinyin
+```
+
+Then you can run the newly-built engine directly:
+
+```
+./src/ibus-engine-libpinyin --ibus
+```
+
+When ibus is next switched to the input method, it will connect to this running instance rather than starting a new one.
+
+You can run the engine in GDB, which allows to catch crashes and set breakpoints:
+
+```
+gdb --args ./src/ibus-engine-libpinyin --ibus
+```
