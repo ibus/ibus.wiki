@@ -19,6 +19,7 @@ Welcome to IBus project! It is a next generation input framework.
 * [Array input method](http://code.google.com/p/ibus-array/)
 * [Sun pinyin](http://code.google.com/p/sunpinyin/)
 * [Sogou Pinyin Cloud Client](http://code.google.com/p/ibus-cloud-pinyin/)
+* [Unikey engine](http://code.google.com/p/ibus-unikey/)
 * [Fitx engine](http://code.google.com/p/fitx/)
 * [Mozc engine for Japanese](https://github.com/google/mozc)
 * [Input pad](https://github.com/fujiwarat/input-pad/wiki)
@@ -32,7 +33,6 @@ Welcome to IBus project! It is a next generation input framework.
 * [ibus-libpinyin](https://github.com/libpinyin)
 * [ibus-typing-booster](https://mike-fabian.github.io/ibus-typing-booster/)
 * [IBus-Braille](https://zendalona.com/ibus-braille/)
-* [ibus-bamboo](https://github.com/BambooEngine/ibus-bamboo)
 
 ## IRC
 We have an #ibus channel on [Libera.Chat](https://libera.chat/) for developers.
@@ -67,7 +67,6 @@ We have an #ibus channel on [Libera.Chat](https://libera.chat/) for developers.
 * [ibus-kmfl / keyman](https://github.com/keymanapp/keyman/)
 * [ibus-teni](https://github.com/teni-ime/ibus-teni)
 * [ibus-braille](https://github.com/zendalona/ibus-braille)
-* [ibus-bamboo](https://github.com/BambooEngine/ibus-bamboo)
 
 ### Groups
 * [Users' group](http://groups.google.com/group/ibus-user)
