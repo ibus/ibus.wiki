@@ -7,6 +7,7 @@
   * [Gentoo](Gentoo)
   * [Ubuntu](Ubuntu)
   * [Debian](Debian)
+  * [Wayland Desktop Environment](WaylandDesktop)
 * [FAQ](FAQ)
   * [IBusStartUpTroubleShooting](IBusStartUpTroubleShooting)
   * [FAQ中文版](FAQCN)
