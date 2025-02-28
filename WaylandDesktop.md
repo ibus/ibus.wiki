@@ -36,6 +36,7 @@ GNOME-Shell can connect ibus-daemon with D-Bus methods without using the Wayland
     Description=IBus Daemon for GNOME
     ExecStart=sh -c 'exec /usr/bin/ibus-daemon --panel disable $([ "$XDG_SESSION_TYPE" = "x11" ] && echo "--xim")'
     BusName=org.freedesktop.IBus
+<br />
 
     1. Run `gnome-control-center keyboard` command to launch the desktop setting application
     2. Click "Compose Key" button in the "Special Character Entry" section
@@ -50,7 +51,8 @@ Plasma Wayland supports the Wayland input-method protocol version 1 and IBus has
     1. Run systemsettings command to launch the desktop setting application
     2. Select “Keyboard” -> “Virtual Keyboard” section
     3. Select “IBus Wayland” icon and click “Apply” button
-
+<br />
+ 
     1. Run systemsettings command to launch the desktop setting application
     2. Select “Keyboard” -> “Keyboard” section
     3. Enable “Configure keyboard options” check button
