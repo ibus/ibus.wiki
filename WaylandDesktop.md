@@ -175,7 +175,7 @@ COSMIC supports the Wayland input-method protocol version 2 and IBus will suppor
 
 Labwc supports the Wayland input-method protocol version 2 and IBus will support it in 1.5.32. You can follow the setup below or run `ibus start --type wayland` command by manual. Labwc does not provide the session configuration(`/etc/xdg/labwc`) by default and it's available in `/usr/share/doc/labwc` directory and labwc-config(5).
 
-    % sudo dnf group install labwc-session waybar
+    % sudo dnf group install labwc-session waybar alacritty
 <br />
 
     % cat ~/.config/labwc/autostart 
@@ -187,11 +187,7 @@ Labwc supports the Wayland input-method protocol version 2 and IBus will support
     XKB_DEFAULT_LAYOUT=us
     XKB_DEFAULT_OPTIONS=ctrl:swapcaps,compose:rctrl
     
-    % diff /usr/share/doc/labwc/menu.xml ~/.config/labwc/menu.xml 
-    62c62
-    <     <action name="Execute" command="alacritty" />
-    ---
-    >     <action name="Execute" command="foot" />
+    % cp /usr/share/doc/labwc/menu.xml ~/.config/labwc/.
     
     % cat ~/.config/labwc/rc.xml
     <?xml version="1.0"?>
@@ -209,7 +205,7 @@ Labwc supports the Wayland input-method protocol version 2 and IBus will support
           <action name="NextWindow" />
         </keybind>
         <keybind key="W-Return">
-          <action name="Execute" command="foot" />
+          <action name="Execute" command="alacritty" />
         </keybind>
         <keybind key="A-F3">
           <action name="Execute" command="bemenu-run" />
