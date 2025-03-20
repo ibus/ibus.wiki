@@ -9,6 +9,7 @@ Setup Wayland Desktop Environment
 * ### [Sway desktop environment](#sway)
 * ### [Hyprland desktop environment](#hyprland)
 * ### [COSMIC dekstop enviroment](#cosmic)
+* ### [Labwc dekstop enviroment](#labwc)
 
 
 <h2 id="weston">Weston desktop environment</h1>
@@ -168,3 +169,104 @@ COSMIC supports the Wayland input-method protocol version 2 and IBus will suppor
     NoDisplay=true
     X-Desktop-File-Install-Version=0.27
     OnlyShowIn=COSMIC
+
+
+<h2 id="labwc">Labwc desktop environment</h1>
+
+Labwc supports the Wayland input-method protocol version 2 and IBus will support it in 1.5.32. You can follow the setup below or run `ibus start --type wayland` command by manual. Labwc does not provide the session configuration(`/etc/xdg/labwc`) by default and it's available in `/usr/share/doc/labwc` directory and labwc-config(5).
+
+    % sudo dnf group install labwc-session waybar
+<br />
+
+    % cat ~/.config/labwc/autostart 
+    waybar &
+    sleep 1
+    ibus start --type wayland
+    
+    % cat ~/.config/labwc/environment 
+    XKB_DEFAULT_LAYOUT=us
+    XKB_DEFAULT_OPTIONS=ctrl:swapcaps,compose:rctrl
+    
+    % diff /usr/share/doc/labwc/menu.xml ~/.config/labwc/menu.xml 
+    62c62
+    <     <action name="Execute" command="alacritty" />
+    ---
+    >     <action name="Execute" command="foot" />
+    
+    % cat ~/.config/labwc/rc.xml
+    <?xml version="1.0"?>
+    <!-- Refer /usr/share/doc/labwc/rc.xml.all -->
+    
+    <labwc_config>
+      <desktops number="2" popupTime="500" prefix="ws" />
+    
+      <keyboard>
+        <numlock>on</numlock>
+        <layoutScope>global</layoutScope>
+        <repeatRate>25</repeatRate>
+        <repeatDelay>600</repeatDelay>
+        <keybind key="A-Tab">
+          <action name="NextWindow" />
+        </keybind>
+        <keybind key="W-Return">
+          <action name="Execute" command="foot" />
+        </keybind>
+        <keybind key="A-F3">
+          <action name="Execute" command="bemenu-run" />
+        </keybind>
+        <keybind key="A-F4">
+          <action name="Close" />
+        </keybind>
+        <keybind key="A-Space">
+          <action name="ShowMenu" menu="client-menu" atCursor="no" />
+        </keybind>
+        <!-- Disable for IBus IME Switcher
+        <keybind key="W-Space">
+          <action name="ShowMenu" menu="client-list-combined-menu" />
+          <position>
+            <x>center</x> 
+            <y>center</y>
+          </position>
+        </keybind>
+        -->
+      </keyboard>
+    
+      <mouse>
+        <context name="Frame">
+          <mousebind button="Left" action="Press">
+            <action name="Focus" />
+            <action name="Raise" />
+          </mousebind>
+          <mousebind button="Left" action="Drag">
+            <action name="Move" />
+          </mousebind>
+        </context>
+        <context name="TitleBar">
+          <mousebind button="Left" action="Press">
+            <action name="Focus" />
+            <action name="Raise" />
+          </mousebind>
+          <mousebind button="Left" action="Drag">
+            <action name="Move" />
+          </mousebind>
+          <mousebind button="Right" action="Click">
+            <action name="ShowMenu" menu="client-menu" />
+          </mousebind>
+        </context>
+        <context name="Root">
+          <mousebind button="Left" action="Press">
+            <action name="ShowMenu" menu="root-menu" />
+          </mousebind>
+          <mousebind button="Right" action="Press">
+            <action name="ShowMenu" menu="root-menu" />
+          </mousebind>
+          <mousebind direction="Up" action="Scroll">
+            <action name="GoToDesktop" to="left" wrap="yes" />
+          </mousebind>
+          <mousebind direction="Down" action="Scroll">
+            <action name="GoToDesktop" to="right" wrap="yes" />
+          </mousebind>
+        </context>
+      </mouse>
+    
+    </labwc_config>
