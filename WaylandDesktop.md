@@ -270,3 +270,7 @@ Labwc supports the Wayland input-method protocol version 2 and IBus will support
       </mouse>
     
     </labwc_config>
+    
+    % cat ~/.config/labwc/shutdown 
+    shutdown -h now
+
