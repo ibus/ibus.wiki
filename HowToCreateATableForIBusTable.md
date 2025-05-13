@@ -13,15 +13,15 @@ Phase-Deploy, Featured
     * The 2nd field is *Phrase*: Word/phrase to be produced.
     * The 3rd field is *Frequency*: The usage frequency of that phrase. Phrases with more frequency will be in front of candidate list.
 6. Install `ibus-table` if you have not.
-7. Run
+7. Run <pre>
     ```
     ibus-table-createdb -n ${DATADIR}/ibus-table/tables/your-im-table.db -s your-im.table.txt
     cp your-im-table.svg ${DATADIR}/ibus-table/icons/
-    ```
-8. Restart `ibus-daemon` by
+    ```</pre>
+8. Restart `ibus-daemon` by<pre>
     ```
     ibus-daemon -drx
-    ```
+    ```</pre>
 9. Open `ibus-setup`, add your newly created input method then enjoy!
 
 # For input method developers #
