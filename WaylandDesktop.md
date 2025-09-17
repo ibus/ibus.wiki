@@ -10,6 +10,7 @@ Setup Wayland Desktop Environment
 * ### [Hyprland desktop environment](#hyprland)
 * ### [COSMIC dekstop enviroment](#cosmic)
 * ### [Labwc dekstop enviroment](#labwc)
+* ### [XFCE dekstop enviroment](#xfce)
 
 
 <h2 id="weston">Weston desktop environment</h1>
@@ -48,6 +49,8 @@ GNOME-Shell can connect ibus-daemon with D-Bus methods without using the Wayland
 
 Plasma Wayland supports the Wayland input-method protocol version 1 and IBus has supported it since version [1.5.29](https://github.com/ibus/ibus/releases/tag/1.5.29). IBus provides `/usr/share/applications/org.freedesktop.IBus.Panel.Wayland.Gtk3.desktop` file which can be loaded by the Plasma configurations. You can follow the setup below. Alternatively, `run ibus start --type kde-wayland` command manually. (You also would like to add `--verbose` option for `ibus start` command.)
 
+    % sudo dnf group install kde-desktop
+<br />
 
     1. Run systemsettings command to launch the desktop setting application
     2. Select “Keyboard” -> “Virtual Keyboard” section
@@ -175,7 +178,7 @@ COSMIC supports the Wayland input-method protocol version 2 and IBus will suppor
 
 Labwc supports the Wayland input-method protocol version 2 and IBus will support it in 1.5.32. You can follow the setup below or run `ibus start --type wayland` command by manual. Labwc does not provide the session configuration(`/etc/xdg/labwc`) by default and it's available in `/usr/share/doc/labwc` directory and labwc-config(5).
 
-    % sudo dnf group install labwc-session waybar alacritty
+    % sudo dnf install labwc-session waybar alacritty
 <br />
 
     % cat ~/.config/labwc/autostart 
@@ -266,3 +269,21 @@ Labwc supports the Wayland input-method protocol version 2 and IBus will support
       </mouse>
     
     </labwc_config>
+
+
+<h2 id="xfce">XFCE desktop environment</h1>
+
+XFCE 4.20 supports the Wayland input-method protocol version 2 (based on Labwc in Fedora). You can follow the setup below or run `ibus start --type wayland` command by manual. XFCE does not use the default Labwc user configuration but the XFCE specific one:
+
+    % sudo dnf group list --hidden
+    % sudo dnf group install xfce-desktop
+    % sudo dnf install xfce4-session-wayland-session
+<br />
+
+    % cat ~/.config/xfce4/labwc/autostart
+    ibus start --type wayland
+    
+    % cat ~/.config/xfce4/labwc/environment
+    XKB_DEFAULT_LAYOUT=us
+    XKB_DEFAULT_OPTIONS=ctrl:swapcaps,compose:rctrl
+    XCURSOR_THEME=Adwaita
