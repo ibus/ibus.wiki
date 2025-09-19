@@ -8,9 +8,9 @@ Setup Wayland Desktop Environment
 * ### [Plasma Wayland desktop environment (KDE)](#kde)
 * ### [Sway desktop environment](#sway)
 * ### [Hyprland desktop environment](#hyprland)
-* ### [COSMIC dekstop enviroment](#cosmic)
-* ### [Labwc dekstop enviroment](#labwc)
-* ### [XFCE dekstop enviroment](#xfce)
+* ### [COSMIC desktop environment](#cosmic)
+* ### [Labwc desktop environment](#labwc)
+* ### [XFCE desktop environment](#xfce)
 
 
 <h2 id="weston">Weston desktop environment</h1>
