@@ -143,7 +143,7 @@ Hyprland supports the Wayland input-method protocol version 2 and IBus will supp
     font_family family="Source Code Pro"
 
 
-<h2 id="cosmic">COSMIC dekstop enviroment</h1>
+<h2 id="cosmic">COSMIC desktop enviroment</h1>
 
 COSMIC supports the Wayland input-method protocol version 2 and IBus will support it in 1.5.32. You can follow the setup below or run `ibus start --type wayland` command by manual.
 
