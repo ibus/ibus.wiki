@@ -296,6 +296,7 @@ Budgie 10.10 supports the Wayland input-method protocol version 2. You can follo
 
     % sudo dnf group list --hidden
     % sudo dnf group install budgie-desktop
+<br />
 
     % cat ~/.config/budgie-desktop/labwc/autostart
     ibus start --type wayland
