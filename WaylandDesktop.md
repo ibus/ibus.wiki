@@ -12,6 +12,7 @@ Setup Wayland Desktop Environment
 * ### [Labwc desktop environment](#labwc)
 * ### [XFCE desktop environment](#xfce)
 * ### [Budgie desktop environment](#budgie)
+* ### [LXQt desktop environment](#lxqt)
 
 
 <h2 id="weston">Weston desktop environment</h2>
@@ -313,3 +314,29 @@ I'd suggest to set `QT_IM_MODULES` for Wayland below.
     XCURSOR_SIZE=24
     QT_IM_MODULES=wayland;ibus
     % chmod 444 ~/.config/budgie-desktop/labwc/environment
+
+
+<h2 id="lxqt">LXQt desktop environment</h2>
+
+LXQt Wayland switches the default compositor Labwc to Miriway in Fedora 44 but IBus has a problem with Miriway at present. It works if you add the `compositor=labwc` line to "[General]" tag in `~/.config/lxqt/session.conf` file.
+
+    % sudo dnf group list --hidden
+    % sudo dnf group install lxqt-desktop
+<br />
+
+    % cat ~/.config/lxqt/session.conf
+    [General]
+    __userfile__=true
+    lock_screen_before_power_actions=false
+    compositor=labwc
+    
+    [Environment]
+    GTK_CSD=0
+    GTK_OVERLAY_SCROLLING=0
+    MIRIWAY_SYSTEM_LOCALE1_KEYMAP=1
+
+    % cat ~/.config/lxqt/labwc/environment
+    XKB_DEFAULT_LAYOUT=us
+    XKB_DEFAULT_OPTIONS=ctrl:swapcaps,compose:rctrl
+
+    % echo "ibus start --type wayland" >> ~/.config/lxqt/labwc/autostart
