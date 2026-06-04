@@ -13,6 +13,7 @@ Setup Wayland Desktop Environment
 * ### [XFCE desktop environment](#xfce)
 * ### [Budgie desktop environment](#budgie)
 * ### [LXQt desktop environment](#lxqt)
+* ### [Niri desktop environment](#niri)
 
 
 <h2 id="weston">Weston desktop environment</h2>
@@ -335,3 +336,54 @@ LXQt Wayland switches the default compositor Labwc to Miriway in Fedora 44 but I
     XKB_DEFAULT_OPTIONS=ctrl:swapcaps,compose:rctrl
     
     % echo "ibus start --type wayland" >> ~/.config/lxqt/labwc/autostart
+
+
+<h2 id="niri">Niri desktop environment</h2>
+
+Niri supports the Wayland input-method protocol version 2. You can follow the setup below or run `ibus start --type wayland` command by manual. Once you start the Niri session, the user configuration file is `~/.config/niri/config.kdl`. Unfortunately `spawn-at-startup` and `spawn-sh-at-startup` keywords do not work with IBus in that confi file but the file also explains about "xdg-desktop-autostart" and it works to start ibus. If you setup Niri in a virtual host, need to configure 3D acceleration. [Here](#3d-accel) is the configuration of virt-manager(qemu).
+
+    % sudo dnf install niri waybar
+<br />
+    
+    % cat ~/.config/niri/config.kdl
+    input (
+        keyboard (
+            xkb (
+                layout: "us"
+                options: "ctrl:swapcaps,compose:rctrl"
+            }
+            numlock
+        )
+    ...
+    )
+    
+    spawn-at-startup "waybar"
+
+    % cat ~/.config/autostart/org.freedesktop.IBus.Panel.Wayland.Gtk3.desktop 
+    [Desktop Entry]
+    # IBus Wayland is a branding name but not translatable.
+    Name=IBus Wayland
+    Exec=ibus start --type wayland
+    Type=Application
+    Icon=ibus
+    NoDisplay=true
+    X-Desktop-File-Install-Version=0.27
+    OnlyShowIn=niri
+
+***
+
+
+<h3 id="3d-accel">Configuration 3D acceleration with Virt Manager(QEMU)</h3>
+
+1. Click "View" -> "Detail" menu item
+1. Select "Display Spice" item
+1. Choose "Spice server" in Type
+1. Change "Address" to "None" in Listen Type
+1. Enable "Open GL" check button
+1. Change "automation" to your rendering hardware
+1. Select "Video Virtio" item
+1. Choose "Virtio" in Model
+1. Enable "3D acceleration" check button
+1. Click "Apply" button
+1. Click "View" -> "Console" menu item
+1. Click "Virtual Machine" -> "Run" menu item
