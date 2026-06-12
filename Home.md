@@ -55,6 +55,7 @@ We have an #ibus channel on [Libera.Chat](https://libera.chat/) for developers.
 * [ibus-m17n](https://github.com/ibus/ibus-m17n/)
 * [ibus-teni](https://github.com/teni-ime/ibus-teni)
 * [ibus-unikey](https://github.com/vn-input/ibus-unikey/)
+* [ibus-bamboo](https://github.com/bambooengine/ibus-bamboo/)
 * [pyzy](https://code.google.com/p/pyzy/)
 * [input pad](https://github.com/fujiwarat/input-pad/wiki)
 * [ibus-handwrite](https://github.com/microcai/ibus-handwrite/)
