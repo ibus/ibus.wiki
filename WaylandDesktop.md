@@ -340,7 +340,7 @@ LXQt Wayland switches the default compositor Labwc to Miriway in Fedora 44 but I
 
 <h2 id="niri">Niri desktop environment</h2>
 
-Niri supports the Wayland input-method protocol version 2. You can follow the setup below or run `ibus start --type wayland` command by manual. Once you start the Niri session, the user configuration file is `~/.config/niri/config.kdl`. Unfortunately `spawn-at-startup` and `spawn-sh-at-startup` keywords do not work with IBus in that confi file but the file also explains about "xdg-desktop-autostart" and it works to start ibus. If you setup Niri in a virtual host, need to configure 3D acceleration. [Here](#3d-accel) is the configuration of virt-manager(qemu).
+Niri supports the Wayland input-method protocol version 2. You can follow the setup below or run `ibus start --type wayland` command by manual. Once you start the Niri session, the user configuration file is `~/.config/niri/config.kdl`. Unfortunately `spawn-at-startup` and `spawn-sh-at-startup` keywords do not work with IBus in that config file but the file also explains about "xdg-desktop-autostart" and it works to start ibus. If you setup Niri in a virtual host, need to configure 3D acceleration. [Here](#3d-accel) is the configuration of virt-manager(qemu).
 
     % sudo dnf install niri waybar
 <br />
